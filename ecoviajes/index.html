@@ -5,18 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoViajes - Turismo Sostenible</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/maps.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Chat WhatsApp Flotante -->
+    <div class="whatsapp-widget">
+        <div class="whatsapp-tooltip">¿Necesitas ayuda? ¡Escríbenos!</div>
+        <a href="https://wa.me/1234567890?text=Hola%20EcoViajes,%20me%20interesa%20saber%20más%20sobre%20turismo%20sostenible%20💚" 
+           target="_blank" 
+           class="whatsapp-float">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
     <!-- Navegación -->
     <nav>
         <div class="nav-container">
-            <div class="logo">EcoViajes</div>
+            <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">EcoViajes</a></div>
             <ul class="nav-links">
-                <li><a href="#beneficios">Beneficios</a></li>
-                <li><a href="#destinos">Destinos</a></li>
-                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="index.html#destinos">Destinos</a></li>
+                <li><a href="index.html#testimonios">Testimonios</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="galeria.html">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#ubicaciones">Ubicaciones</a></li>
             </ul>
         </div>
     </nav>
@@ -74,39 +89,48 @@
                 <div class="benefit-img">
                     <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Costa Rica">
                 </div>
-                <div class="destination-info">
-                    <h3>Costa Rica</h3>
-                    <div class="rating">★★★★★</div>
-                    <p>Descubre la capital mundial del ecoturismo con sus parques nacionales y biodiversidad incomparable.</p>
-                    <a href="#" class="btn" style="margin-top: 1rem;">Ver Paquetes</a>
-                </div>
-            </div>
-            
-            <div class="destination-card">
-                <div class="benefit-img">
-                    <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Noruega">
-                </div>
-                <div class="destination-info">
-                    <h3>Noruega</h3>
-                    <div class="rating">★★★★☆</div>
-                    <p>Explora los fiordos noruegos con tours en barcos eléctricos y alojamientos con energía renovable.</p>
-                    <a href="#" class="btn" style="margin-top: 1rem;">Ver Paquetes</a>
-                </div>
-            </div>
-            
-            <div class="destination-card">
-                <div class="benefit-img">
-                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Bhután">
-                </div>
-                <div class="destination-info">
-                    <h3>Bhután</h3>
-                    <div class="rating">★★★★★</div>
-                    <p>El único país carbono negativo del mundo, donde el turismo sostenible es política de estado.</p>
-                    <a href="#" class="btn" style="margin-top: 1rem;">Ver Paquetes</a>
-                </div>
-            </div>
-        </div>
-    </section>
+     <!-- En tu index.html, reemplaza los botones "Ver Paquetes" por: -->
+<div class="destination-card">
+    <div class="benefit-img">
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Costa Rica">
+    </div>
+    <div class="destination-info">
+        <h3>Costa Rica</h3>
+        <div class="rating">★★★★★</div>
+        <p>Descubre la capital mundial del ecoturismo con sus parques nacionales y biodiversidad incomparable.</p>
+        <button class="btn btn-ver-paquetes" style="margin-top: 1rem;">
+            <i class="fas fa-eye"></i> Ver Paquetes
+        </button>
+    </div>
+</div>
+
+<div class="destination-card">
+    <div class="benefit-img">
+        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Noruega">
+    </div>
+    <div class="destination-info">
+        <h3>Noruega</h3>
+        <div class="rating">★★★★☆</div>
+        <p>Explora los fiordos noruegos con tours en barcos eléctricos y alojamientos con energía renovable.</p>
+        <button class="btn btn-ver-paquetes" style="margin-top: 1rem;">
+            <i class="fas fa-eye"></i> Ver Paquetes
+        </button>
+    </div>
+</div>
+
+<div class="destination-card">
+    <div class="benefit-img">
+        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Bhután">
+    </div>
+    <div class="destination-info">
+        <h3>Bhután</h3>
+        <div class="rating">★★★★★</div>
+        <p>El único país carbono negativo del mundo, donde el turismo sostenible es política de estado.</p>
+        <button class="btn btn-ver-paquetes" style="margin-top: 1rem;">
+            <i class="fas fa-eye"></i> Ver Paquetes
+        </button>
+    </div>
+</div>
 
     <!-- Sección 3: Testimonios -->
     <section id="testimonios" class="section testimonials">
@@ -135,6 +159,290 @@
         </div>
     </section>
 
+    <!-- Sección 4: Contacto -->
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>¿Listo para tu aventura sostenible?</h3>
+                <p>Completa el formulario y nos pondremos en contacto contigo en menos de 24 horas.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@ecoviajes.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+57 (320) 885-8643</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>Lun - Vie: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+                
+                <div class="form-group">
+                    <label for="tipo-consulta">Tipo de Consulta *</label>
+                    <select id="tipo-consulta" name="tipo-consulta" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="presupuesto">Solicitar Presupuesto</option>
+                        <option value="informacion">Información sobre Destinos</option>
+                        <option value="personalizar">Personalizar Viaje</option>
+                        <option value="grupo">Viaje en Grupo</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="destino-interes">Destino de Interés</label>
+                    <select id="destino-interes" name="destino-interes">
+                        <option value="">Selecciona un destino</option>
+                        <option value="costa-rica">Costa Rica</option>
+                        <option value="noruega">Noruega</option>
+                        <option value="bhutan">Bhután</option>
+                        <option value="indeciso">Todavía no sé</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tus preferencias de viaje, fechas tentativas, número de viajeros..." required></textarea>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Deseo recibir información sobre viajes sostenibles y ofertas especiales</label>
+                </div>
+                
+                <button type="submit" class="btn btn-submit">
+                    <span class="btn-text">Enviar Consulta</span>
+                    <div class="btn-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Enviando...
+                    </div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sección 5: Ubicaciones -->
+    <section id="ubicaciones" class="section locations-section">
+        <h2 class="section-title">Nuestros Destinos en el Mundo</h2>
+        <p class="section-subtitle">Explora los lugares sostenibles que visitamos</p>
+        
+        <div class="locations-container">
+            <div class="locations-sidebar">
+                <div class="location-filters">
+                    <h3>Filtrar Destinos</h3>
+                    <div class="filter-group">
+                        <label for="tipo-destino">Tipo de Destino:</label>
+                        <select id="tipo-destino">
+                            <option value="todos">Todos los destinos</option>
+                            <option value="aventura">Aventura</option>
+                            <option value="playa">Playa</option>
+                            <option value="montaña">Montaña</option>
+                            <option value="cultural">Cultural</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="dificultad">Dificultad:</label>
+                        <select id="dificultad">
+                            <option value="todos">Todas</option>
+                            <option value="facil">Fácil</option>
+                            <option value="moderado">Moderado</option>
+                            <option value="dificil">Difícil</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="locations-list" id="locations-list">
+                    <!-- Los destinos se cargarán aquí -->
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div id="map-placeholder" class="map-placeholder">
+                    <div class="placeholder-content">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Mapa Interactivo</h3>
+                        <p>Próximamente integraremos Google Maps para que explores nuestros destinos de forma interactiva.</p>
+                        <div class="placeholder-features">
+                            <div class="feature-item">
+                                <i class="fas fa-map-pin"></i>
+                                <span>Ubicaciones exactas</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-route"></i>
+                                <span>Rutas personalizadas</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-satellite"></i>
+                                <span>Vista satelital</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Calculadora de Huella de Carbono -->
+    <section id="huella-carbono" class="section carbon-section">
+        <div class="carbon-container">
+            <div class="carbon-header">
+                <h2 class="section-title">Calcula tu Huella de Carbono</h2>
+                <p>Descubre el impacto ambiental de tu viaje y cómo compensarlo</p>
+            </div>
+            
+            <div class="carbon-content">
+                <!-- Columna izquierda: Calculadora -->
+                <div class="carbon-calculator-column">
+                    <div class="calculator-form">
+                        <div class="calc-step">
+                            <label for="transporte">Medio de Transporte Principal</label>
+                            <select id="transporte" class="calc-input">
+                                <option value="">Selecciona transporte</option>
+                                <option value="avion">Avión</option>
+                                <option value="auto">Automóvil</option>
+                                <option value="tren">Tren</option>
+                                <option value="autobus">Autobús</option>
+                                <option value="transporte-local">Transporte Local</option>
+                            </select>
+                        </div>
+                        
+                        <div class="calc-step">
+                            <label for="distancia">Distancia del Viaje (km)</label>
+                            <input type="number" id="distancia" class="calc-input" 
+                                   placeholder="Ej: 500" min="1" max="50000">
+                            <small class="calc-help">Distancia aproximada de ida y vuelta</small>
+                        </div>
+                        
+                        <div class="calc-step">
+                            <label for="duracion">Duración de la Estancia (días)</label>
+                            <input type="number" id="duracion" class="calc-input" 
+                                   placeholder="Ej: 7" min="1" max="365">
+                        </div>
+                        
+                        <div class="calc-step">
+                            <label for="viajeros">Número de Viajeros</label>
+                            <input type="number" id="viajeros" class="calc-input" 
+                                   placeholder="Ej: 2" min="1" max="20" value="1">
+                        </div>
+                        
+                        <button id="calcular-huella" class="btn-calculate">
+                            <i class="fas fa-leaf"></i> Calcular Huella de Carbono
+                        </button>
+                    </div>
+                    
+                    <div class="calculator-results" id="results-container" style="display: none;">
+                        <div class="results-header">
+                            <h3>Resultado de tu Huella de Carbono</h3>
+                            <div class="carbon-score" id="carbon-score">0 kg CO₂</div>
+                        </div>
+                        
+                        <div class="results-details">
+                            <div class="result-item">
+                                <span class="result-label">Emisiones totales:</span>
+                                <span class="result-value" id="emisiones-totales">0 kg CO₂</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Por persona:</span>
+                                <span class="result-value" id="emisiones-persona">0 kg CO₂</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Equivalente en árboles:</span>
+                                <span class="result-value" id="equivalente-arboles">0 árboles</span>
+                            </div>
+                        </div>
+                        
+                        <div class="compensation-options">
+                            <h4>¿Cómo compensar tu huella?</h4>
+                            <div class="compensation-item">
+                                <i class="fas fa-tree"></i>
+                                <span>Planta <strong id="arboles-compensar">0 árboles</strong></span>
+                            </div>
+                            <div class="compensation-item">
+                                <i class="fas fa-solar-panel"></i>
+                                <span>Contribuye a proyectos de energía renovable</span>
+                            </div>
+                            <div class="compensation-item">
+                                <i class="fas fa-hand-holding-heart"></i>
+                                <span>Apoya comunidades locales sostenibles</span>
+                            </div>
+                        </div>
+                        
+                        <div class="results-actions">
+                            <button id="recalcular" class="btn-secondary">
+                                <i class="fas fa-redo"></i> Calcular Nuevamente
+                            </button>
+                            <button id="saber-mas" class="carbon-btn">
+                                <i class="fas fa-info-circle"></i> Saber Más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna derecha: Tips -->
+                <div class="carbon-tips-column">
+                    <div class="carbon-tips">
+                        <h3>💡 Tips para Reducir tu Huella</h3>
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <i class="fas fa-plane"></i>
+                                <h4>Vuela Directo</h4>
+                                <p>Los despegues y aterrizajes generan más emisiones</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-train"></i>
+                                <h4>Usa Trenes</h4>
+                                <p>El tren emite hasta 80% menos que el avión</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-home"></i>
+                                <h4>Alojamiento Sostenible</h4>
+                                <p>Elige eco-lodges con energías renovables</p>
+                            </div>
+                            <div class="tip-card">
+                                <i class="fas fa-utensils"></i>
+                                <h4>Come Local</h4>
+                                <p>Reduce la huella de transporte de alimentos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="logo">EcoViajes</div>
@@ -145,14 +453,16 @@
             <li><a href="blog.html">Blog</a></li>
             <li><a href="galeria.html">Galería</a></li>
         </ul>
+        <!--Redes Sociales-->
         <div class="social-icons">
-            <a href="#"><i class="fab fa-facebook">f</i></a>
-            <a href="#"><i class="fab fa-instagram">i</i></a>
-            <a href="#"><i class="fab fa-twitter">t</i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
         </div>
         <p>&copy; 2025 EcoViajes. Todos los derechos reservados.</p>
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/carbon-calculator.js"></script>
 </body>
 </html>

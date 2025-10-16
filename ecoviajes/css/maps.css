@@ -1,0 +1,371 @@
+/* ===== SECCIÓN UBICACIONES (GOOGLE MAPS) ===== */
+.locations-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+/* Contenedor principal */
+.locations-container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 2rem;
+    height: 600px;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+/* Sidebar - altura fija con scroll */
+.locations-sidebar {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Filtros - más grandes y mejor espaciados */
+.location-filters {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #f1f3f4;
+    flex-shrink: 0;
+}
+
+.location-filters h3 {
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.filter-group {
+    margin-bottom: 1.5rem;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 1rem;
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    background: white;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.filter-group select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+}
+
+.filter-group select:hover {
+    border-color: var(--secondary);
+}
+
+/* Lista de destinos */
+.locations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+/* Estados de los destinos */
+.location-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    flex-shrink: 0;
+}
+
+.location-card:hover {
+    background: white;
+    border-color: var(--primary);
+    transform: translateX(5px);
+}
+
+.location-card.active {
+    background: white;
+    border-color: var(--primary);
+    box-shadow: 0 5px 15px rgba(46, 139, 87, 0.2);
+}
+
+.location-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.8rem;
+}
+
+.location-name {
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+}
+
+.location-country {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.location-rating {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.location-details {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+/* Coordenadas en las tarjetas */
+.location-coordinates {
+    margin: 0.8rem 0;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.location-coordinates small {
+    font-size: 0.8rem;
+}
+
+.location-coordinates i {
+    color: var(--primary);
+    font-size: 0.9rem;
+}
+
+.location-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.8rem 0;
+}
+
+.location-feature {
+    background: var(--primary);
+    color: white;
+    padding: 0.3rem 0.7rem;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Botones de acción */
+.location-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.btn-location-info {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 0.3s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn-location-info:hover {
+    background: #267a4d;
+    transform: translateY(-1px);
+}
+
+/* Placeholder del mapa - misma altura que sidebar */
+.map-placeholder {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.map-placeholder::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+}
+
+.placeholder-content {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+}
+
+.placeholder-content i {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+}
+
+.placeholder-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.placeholder-content p {
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.placeholder-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    justify-content: center;
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+.feature-item i {
+    font-size: 1.1rem !important;
+    margin-bottom: 0 !important;
+}
+
+/* Estilos para cuando se selecciona un destino */
+.placeholder-content img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border: 3px solid rgba(255,255,255,0.2);
+}
+
+/* Eliminar controles del mapa que no usaremos */
+.map-controls {
+    display: none;
+}
+
+/* Estados de carga */
+.location-loading {
+    text-align: center;
+    color: #666;
+    padding: 2rem;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .locations-container {
+        grid-template-columns: 320px 1fr;
+        height: 550px;
+    }
+    
+    .locations-sidebar {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .locations-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 400px;
+        height: auto;
+        gap: 1.5rem;
+    }
+    
+    .locations-sidebar {
+        max-height: 400px;
+        padding: 1.5rem;
+    }
+    
+    .map-placeholder {
+        min-height: 400px;
+    }
+    
+    .placeholder-content {
+        padding: 1.5rem;
+    }
+    
+    .placeholder-content i {
+        font-size: 2.5rem;
+    }
+    
+    .placeholder-content h3 {
+        font-size: 1.3rem;
+    }
+    
+    .filter-group select {
+        padding: 0.7rem 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .locations-sidebar {
+        padding: 1rem;
+    }
+    
+    .location-filters h3 {
+        font-size: 1.2rem;
+    }
+    
+    .filter-group label {
+        font-size: 0.95rem;
+    }
+    
+    .location-card {
+        padding: 1rem;
+    }
+}
