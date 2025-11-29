@@ -135,7 +135,7 @@ function updatePlaceholderWithDestination(destination) {
     });
     
     locationsList.appendChild(card);
-}
+
 
 // Actualizar placeholder con información del destino
 function updatePlaceholderWithDestination(destination) {
